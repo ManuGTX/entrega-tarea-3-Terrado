@@ -1,4 +1,4 @@
-import { FontAwesome, Fontisto, Ionicons } from "@expo/vector-icons";
+import { AntDesign, FontAwesome, Fontisto, Ionicons } from "@expo/vector-icons";
 import { Tabs } from "expo-router";
 
 export default function RootLayout() {
@@ -28,6 +28,15 @@ export default function RootLayout() {
         title: "Profile", 
         tabBarIcon: ({ color, size }) => (
             <FontAwesome name="user" size={size} color={color} />
+          ),
+        }}
+      />
+      <Tabs.Screen 
+      name="galeria" 
+      options={{ 
+        title: "Galeria", 
+        tabBarIcon: ({ color, size }) => (
+            <AntDesign name="unordered-list" size={size} color={color} />
           ),
         }}
       />
